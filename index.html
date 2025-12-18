@@ -75,8 +75,7 @@
 
         .upload-btn {
             background: rgba(20, 20, 20, 0.6); 
-            border: 1px solid rgba(212, 175, 55, 0.4); 
-            color: #d4af37; 
+            color: rgba(20, 20, 20, 0.6); 
             padding: 10px 20px; 
             cursor: pointer; 
             text-transform: uppercase; 
@@ -169,22 +168,18 @@
     <div id="canvas-container"></div>
 
     <div id="ui-layer">
-        <h1>BIN NA RECAP 2025</h1>
+        <h1>365 days of love</h1>
         
         <div class="controls-wrapper">
             <div class="btn-group">
                 <label class="upload-btn">
-                    Select Folder
                     <input type="file" id="folder-input" webkitdirectory directory multiple>
                 </label>
                 
                 <label class="upload-btn">
-                    Select Files
                     <input type="file" id="file-input" multiple accept="image/*">
                 </label>
             </div>
-            <div class="hint-text">Use "Select Folder" to load all photos at once</div>
-            <div class="hint-text" style="opacity: 0.7; font-size: 8px;">Or put photos in "./images/" (e.g., 1.jpg, 2.png, 3.webp)</div>
         </div>
     </div>
 
@@ -224,12 +219,7 @@
                 scanCount: 200, // Số lượng tối đa
                 // Các định dạng file sẽ tự động quét (Bỏ HEIC)
                 extensions: ['jpg', 'jpeg', 'png', 'webp', 'bmp'],
-                images: [
-                    'https://images.unsplash.com/photo-1543589077-47d81606c1bf?q=80&w=600', 
-                    'https://images.unsplash.com/photo-1576919228236-a097c32a5cd4?q=80&w=600',
-                    'https://images.unsplash.com/photo-1512389142860-9c449e58a543?q=80&w=600', 
-                    'https://images.unsplash.com/photo-1482638588057-dce9509db949?q=80&w=600'
-                ]
+                images: []
             }
         };
 
