@@ -77,12 +77,3 @@ npx http-server .
 
 
 ```
-# demochoae
-# demo1
-# test
-# noelnoem
-# noelnoem
-# noel-
-# noelnoem
-# noelnoem
-# phan-thu-ha-ahihi
